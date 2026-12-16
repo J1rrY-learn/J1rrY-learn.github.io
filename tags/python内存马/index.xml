@@ -25,7 +25,7 @@
 123456
 &lt;/code&gt;&lt;/pre&gt;&lt;p&gt;实现登陆后台功能&lt;/p&gt;
 &lt;h2 id=&#34;实现任意文件读取&#34;&gt;实现任意文件读取&lt;/h2&gt;
-&lt;p&gt;&lt;img alt=&#34;image.png&#34; loading=&#34;lazy&#34; src=&#34;https://xzfile.aliyuncs.com/media/upload/picture/20241209154320-42da5512-b601-1.png&#34;&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;image.png&#34; loading=&#34;lazy&#34; src=&#34;https://j1rry-learn.github.io/assets/restored-images/12aa10bdd3823789f9ddf5cc.png&#34;&gt;&lt;/p&gt;
 &lt;p&gt;file后接着具体的文件名 要考虑目录穿越问题
 一般后端这样写都是直接通过  &lt;code&gt;os.path.join&lt;/code&gt; 直接拼接存在任意文件读取
 尝试直接读取当前程序的启动命令查看当前Web应用的绝对路径&lt;/p&gt;</description>
